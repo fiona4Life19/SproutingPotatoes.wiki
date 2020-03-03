@@ -3,16 +3,15 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | id                | integer   | not null, primary key     |
-| username          | string    | not null, indexed, unique |
 | email             | string    | not null, indexed, unique |
+| first_name        | string    | not null, indexed, unique |
+| last_name         | string    | not null, indexed, unique |
 | favorite_movie    | string    |                           |
 | favorite_actor    | string    |                           |
 | favorite_director | string    |                           |
 | celebrity_crush   | string    |                           |
 | password_digest   | string    | not null                  |
 | sesssion_token    | string    | not null, indexed, unique |
-| created_at        | datetime  | not null                  |
-| updated_at        | datetime  | not null                  |
 
 
 * index on ```username, unique: true```
