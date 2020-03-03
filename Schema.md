@@ -11,7 +11,7 @@
 | favorite_director | string    |                           |
 | celebrity_crush   | string    |                           |
 | password_digest   | string    | not null                  |
-| sesssion_token    | string    | not null, indexed, unique |
+| session_token    | string    | not null, indexed, unique |
 
 
 * index on ```username, unique: true```
